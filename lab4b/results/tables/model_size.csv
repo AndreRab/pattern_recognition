@@ -1,0 +1,5 @@
+Model,Wykres,Parametry [M],Backbone [M],Reszta [M],GFLOP @384x384,decoder_channels,note
+DeepLabV3-MobileNetV3,DeepLabV3-MobileNetV3-Large,11.024236,2.971952,8.052284,11.066825472,,
+YOLO11s-seg,YOLO11s-seg,10.113248,5.056624,5.056624,20.226496,,
+U-Net (tu-mobilenetv3_large_100),U-Net-MobileNetV3-Large,9.425986,2.971952,6.454034,26.73282432,"(384, 192, 96, 48, 24)",
+U-Net-ConvNeXt-T (tu-convnext_tiny),U-Net-ConvNeXt-T (VOC),31.931653,27.818592,4.113061000000002,41.00419584,,poza porównaniem równych rozmiarów

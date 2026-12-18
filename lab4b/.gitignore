@@ -1,0 +1,10 @@
+images/
+annotations/
+downloads/
+checkpoints/*.pt
+cache/
+
+.cursor/
+.cursorignore
+
+*.pt

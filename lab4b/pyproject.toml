@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "oxford-pet-lab-b"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "academictorrents>=3.0.0",
+    "ipykernel",
+    "jupyter",
+    "matplotlib",
+    "nbconvert",
+    "notebook",
+    "numpy",
+    "opencv-python-headless",
+    "pandas",
+    "pillow",
+    "scikit-learn",
+    "segmentation-models-pytorch>=0.6.0",
+    "torch",
+    "torchvision",
+    "tqdm",
+    "ultralytics>=8.4.0",
+    "huggingface_hub>=0.26.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["petseg"]
+
+[tool.uv]
+package = true

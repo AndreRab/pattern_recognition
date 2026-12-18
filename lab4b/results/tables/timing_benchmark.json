@@ -1,0 +1,399 @@
+{
+  "meta": {
+    "sample": 50,
+    "repeats": 15,
+    "warmup": 3
+  },
+  "cpu": {
+    "GrabCut (lab A)": {
+      "grabcut": 1622.249556956056
+    },
+    "Ensemble wa\u017cony + morfo (lab A)": {
+      "grabcut": 1642.9670212970811,
+      "kmeans": 3.122568862745538,
+      "watershed": 3.19833351613488,
+      "svm": 4.8381188332762886,
+      "g\u0142osowanie+morfo": 2.1033395905784946
+    },
+    "DeepLab zero-shot": {
+      "sie\u0107 (GPU)": 151.0032608625867
+    },
+    "Hybryda \u00b7 DeepLab (zero-shot)": {
+      "sie\u0107 (GPU)": 148.47157419713525,
+      "pr\u00f3g": 0.08802204678067937
+    },
+    "Hybryda \u00b7 DeepLab pr\u00f3g 0.5": {
+      "sie\u0107 (GPU)": 138.89555394102354,
+      "pr\u00f3g": 0.08755842260628316
+    },
+    "DeepLab fine-tuned": {
+      "sie\u0107 (GPU)": 49.1603883851009
+    },
+    "DeepLab fine-tuned + hybryda": {
+      "sie\u0107 (GPU)": 52.02144726808183,
+      "post": 121.1595061654613
+    },
+    "YOLO-seg zero-shot": {
+      "sie\u0107 (GPU)": 82.92916355493554
+    },
+    "Hybryda \u00b7 YOLO-seg hybryda (morfo + GrabCut)": {
+      "sie\u0107 (GPU)": 84.29777592952206,
+      "post": 137.9772743805661
+    },
+    "YOLO-seg fine-tuned": {
+      "sie\u0107 (GPU)": 39.637482917421345
+    },
+    "YOLO-seg fine-tuned + hybryda": {
+      "sie\u0107 (GPU)": 39.34618831464711,
+      "post": 154.27217975712847
+    },
+    "U-Net-MNv3 bez FT": {
+      "sie\u0107 (GPU)": 113.00411705243943
+    },
+    "U-Net fine-tuned": {
+      "sie\u0107 (GPU)": 112.69360227981817
+    },
+    "U-Net fine-tuned + hybryda": {
+      "sie\u0107 (GPU)": 110.1498331008479,
+      "post": 107.71054455071379
+    },
+    "U-Net-ConvNeXt-T zero-shot": {
+      "sie\u0107 (GPU)": 155.23249032542418
+    },
+    "Hybryda \u00b7 U-Net-ConvNeXt-T hybryda (morfo + GrabCut)": {
+      "sie\u0107 (GPU)": 148.13257871851482,
+      "post": 98.13967654890922
+    },
+    "U-Net-ConvNeXt-T fine-tuned": {
+      "sie\u0107 (GPU)": 143.17234292123857
+    },
+    "U-Net-ConvNeXt-T fine-tuned + hybryda": {
+      "sie\u0107 (GPU)": 142.51059031086817,
+      "post": 95.45496410424434
+    }
+  },
+  "cuda": {
+    "GrabCut (lab A)": {
+      "grabcut": 1622.249556956056
+    },
+    "Ensemble wa\u017cony + morfo (lab A)": {
+      "grabcut": 1642.9670212970811,
+      "kmeans": 3.122568862745538,
+      "watershed": 3.19833351613488,
+      "svm": 4.8381188332762886,
+      "g\u0142osowanie+morfo": 2.1033395905784946
+    },
+    "DeepLab zero-shot": {
+      "sie\u0107 (GPU)": 23.19412558405505
+    },
+    "Hybryda \u00b7 DeepLab (zero-shot)": {
+      "sie\u0107 (GPU)": 21.504166083817832,
+      "pr\u00f3g": 0.09486942938140902
+    },
+    "Hybryda \u00b7 DeepLab pr\u00f3g 0.5": {
+      "sie\u0107 (GPU)": 21.243397913504545,
+      "pr\u00f3g": 0.09604853841786581
+    },
+    "DeepLab fine-tuned": {
+      "sie\u0107 (GPU)": 13.549987244051106
+    },
+    "DeepLab fine-tuned + hybryda": {
+      "sie\u0107 (GPU)": 31.732396971958227,
+      "post": 127.728071898513
+    },
+    "YOLO-seg zero-shot": {
+      "sie\u0107 (GPU)": 19.84295524138724
+    },
+    "Hybryda \u00b7 YOLO-seg hybryda (morfo + GrabCut)": {
+      "sie\u0107 (GPU)": 47.00691161434709,
+      "post": 148.312096086874
+    },
+    "YOLO-seg fine-tuned": {
+      "sie\u0107 (GPU)": 20.39878977344294
+    },
+    "YOLO-seg fine-tuned + hybryda": {
+      "sie\u0107 (GPU)": 32.47087977192132,
+      "post": 165.18876431207173
+    },
+    "U-Net-MNv3 bez FT": {
+      "sie\u0107 (GPU)": 17.64099154516589
+    },
+    "U-Net fine-tuned": {
+      "sie\u0107 (GPU)": 17.9413780226605
+    },
+    "U-Net fine-tuned + hybryda": {
+      "sie\u0107 (GPU)": 35.631574740187105,
+      "post": 103.22411461909843
+    },
+    "U-Net-ConvNeXt-T zero-shot": {
+      "sie\u0107 (GPU)": 18.981680549487166
+    },
+    "Hybryda \u00b7 U-Net-ConvNeXt-T hybryda (morfo + GrabCut)": {
+      "sie\u0107 (GPU)": 37.46025965040705,
+      "post": 103.11611807441417
+    },
+    "U-Net-ConvNeXt-T fine-tuned": {
+      "sie\u0107 (GPU)": 16.359431753497727
+    },
+    "U-Net-ConvNeXt-T fine-tuned + hybryda": {
+      "sie\u0107 (GPU)": 36.37085982815673,
+      "post": 99.80134186307743
+    }
+  },
+  "cpu_spread": {
+    "GrabCut (lab A)": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 1120.714151499567,
+      "sem": 158.4929152594143,
+      "mean_std_within_image": 24.43392232257856
+    },
+    "Ensemble wa\u017cony + morfo (lab A)": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 1140.4998665585615,
+      "sem": 161.29103791718228,
+      "mean_std_within_image": 36.01222139301908
+    },
+    "DeepLab zero-shot": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 29.797377483680172,
+      "sem": 4.213985536057119,
+      "mean_std_within_image": 44.629608086652894
+    },
+    "Hybryda \u00b7 DeepLab (zero-shot)": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 32.48300830565152,
+      "sem": 4.593791089253028,
+      "mean_std_within_image": 41.73355627512549
+    },
+    "Hybryda \u00b7 DeepLab pr\u00f3g 0.5": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 24.309886316366025,
+      "sem": 3.4379370928352952,
+      "mean_std_within_image": 39.290071331560696
+    },
+    "DeepLab fine-tuned": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 10.598543755778543,
+      "sem": 1.4988604320826695,
+      "mean_std_within_image": 23.581165855228214
+    },
+    "DeepLab fine-tuned + hybryda": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 34.145690214626114,
+      "sem": 4.828929819811453,
+      "mean_std_within_image": 33.20179770936005
+    },
+    "YOLO-seg zero-shot": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 9.308375917899518,
+      "sem": 1.3164031466760606,
+      "mean_std_within_image": 6.089102884046626
+    },
+    "Hybryda \u00b7 YOLO-seg hybryda (morfo + GrabCut)": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 53.467742453786535,
+      "sem": 7.561480652761662,
+      "mean_std_within_image": 7.3291211410953085
+    },
+    "YOLO-seg fine-tuned": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 7.3846613729680355,
+      "sem": 1.0443488267184116,
+      "mean_std_within_image": 4.946756220020751
+    },
+    "YOLO-seg fine-tuned + hybryda": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 47.128846219754195,
+      "sem": 6.665025350297235,
+      "mean_std_within_image": 5.583483152791334
+    },
+    "U-Net-MNv3 bez FT": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 2.0603724789961624,
+      "sem": 0.29138067033366477,
+      "mean_std_within_image": 5.203698235292961
+    },
+    "U-Net fine-tuned": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 2.4894537708265947,
+      "sem": 0.35206192856038127,
+      "mean_std_within_image": 5.6277557647433785
+    },
+    "U-Net fine-tuned + hybryda": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 27.435699199068704,
+      "sem": 3.879993790051162,
+      "mean_std_within_image": 7.270091313824408
+    },
+    "U-Net-ConvNeXt-T zero-shot": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 6.69741971783695,
+      "sem": 0.9471581797870001,
+      "mean_std_within_image": 10.811354907674708
+    },
+    "Hybryda \u00b7 U-Net-ConvNeXt-T hybryda (morfo + GrabCut)": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 22.570820606205515,
+      "sem": 3.191996061518596,
+      "mean_std_within_image": 11.056565577569053
+    },
+    "U-Net-ConvNeXt-T fine-tuned": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 2.7656906620391846,
+      "sem": 0.3911277243584439,
+      "mean_std_within_image": 6.990975349845602
+    },
+    "U-Net-ConvNeXt-T fine-tuned + hybryda": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 24.557983356074654,
+      "sem": 3.4730233126693513,
+      "mean_std_within_image": 9.199760660855176
+    }
+  },
+  "cuda_spread": {
+    "GrabCut (lab A)": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 1120.714151499567,
+      "sem": 158.4929152594143,
+      "mean_std_within_image": 24.43392232257856
+    },
+    "Ensemble wa\u017cony + morfo (lab A)": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 1140.4998665585615,
+      "sem": 161.29103791718228,
+      "mean_std_within_image": 36.01222139301908
+    },
+    "DeepLab zero-shot": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 4.607198408649882,
+      "sem": 0.6515562474056404,
+      "mean_std_within_image": 8.93739723728709
+    },
+    "Hybryda \u00b7 DeepLab (zero-shot)": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 3.337995305651674,
+      "sem": 0.4720638232390322,
+      "mean_std_within_image": 7.474819472072955
+    },
+    "Hybryda \u00b7 DeepLab pr\u00f3g 0.5": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 3.0819476082942514,
+      "sem": 0.4358532106173053,
+      "mean_std_within_image": 7.044158546796321
+    },
+    "DeepLab fine-tuned": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 2.153158442001842,
+      "sem": 0.30450258706171285,
+      "mean_std_within_image": 3.7658446510336785
+    },
+    "DeepLab fine-tuned + hybryda": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 39.60199537029024,
+      "sem": 5.600567894970098,
+      "mean_std_within_image": 12.282651539550061
+    },
+    "YOLO-seg zero-shot": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 2.32580142823014,
+      "sem": 0.32891799231897784,
+      "mean_std_within_image": 5.6750521223239705
+    },
+    "Hybryda \u00b7 YOLO-seg hybryda (morfo + GrabCut)": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 62.36411956507786,
+      "sem": 8.81961836943904,
+      "mean_std_within_image": 12.831347933765349
+    },
+    "YOLO-seg fine-tuned": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 2.5086513145578118,
+      "sem": 0.35477687123127505,
+      "mean_std_within_image": 6.4866427141048435
+    },
+    "YOLO-seg fine-tuned + hybryda": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 52.1516798201037,
+      "sem": 7.37536129021299,
+      "mean_std_within_image": 14.375314298450878
+    },
+    "U-Net-MNv3 bez FT": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 2.600204509837645,
+      "sem": 0.36772444827560835,
+      "mean_std_within_image": 4.1530541103115866
+    },
+    "U-Net fine-tuned": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 1.8886201406978471,
+      "sem": 0.2670912217145878,
+      "mean_std_within_image": 3.997793041820361
+    },
+    "U-Net fine-tuned + hybryda": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 37.11550627362561,
+      "sem": 5.248925234650503,
+      "mean_std_within_image": 14.388728276773664
+    },
+    "U-Net-ConvNeXt-T zero-shot": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 3.387965309807714,
+      "sem": 0.47913064899796337,
+      "mean_std_within_image": 4.017858855165141
+    },
+    "Hybryda \u00b7 U-Net-ConvNeXt-T hybryda (morfo + GrabCut)": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 34.84039264244754,
+      "sem": 4.9271755793353105,
+      "mean_std_within_image": 10.698136370505656
+    },
+    "U-Net-ConvNeXt-T fine-tuned": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 2.529730615372356,
+      "sem": 0.35775793454100213,
+      "mean_std_within_image": 4.302203744457326
+    },
+    "U-Net-ConvNeXt-T fine-tuned + hybryda": {
+      "n_images": 50,
+      "repeats": 15,
+      "std_between_images": 29.590802489930496,
+      "sem": 4.184771420276325,
+      "mean_std_within_image": 9.688648969252416
+    }
+  }
+}

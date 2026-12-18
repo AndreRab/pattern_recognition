@@ -1,0 +1,741 @@
+[NbConvertApp] Converting notebook segmentacja_neuronowa.ipynb to notebook
+/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/bin/jupyter-nbconvert", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/jupyter_core/application.py", line 284, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/traitlets/config/application.py", line 1080, in launch_instance
+    app.start()
+    ~~~~~~~~~^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 426, in start
+    self.convert_notebooks()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 603, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 569, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        notebook_filename, resources, input_buffer=input_buffer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 493, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        notebook_filename, resources=resources
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 200, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 219, in from_file
+    return self.from_notebook_node(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        nbformat.read(file_stream, as_version=4), resources=resources, **kw
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/exporters/notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 352, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/preprocessors/base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/preprocessors/execute.py", line 111, in preprocess
+    self.preprocess_cell(cell, resources, index)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/preprocessors/execute.py", line 132, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/jupyter_core/utils/__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/womackow/.local/share/uv/python/cpython-3.13.15-linux-x86_64-gnu/lib/python3.13/asyncio/base_events.py", line 726, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbclient/client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbclient/client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+# SVM + ensemble lab A (parametry jak w A) — z cache wag na dysku
+SVM_CACHE = cache_dir / "svm_lab_a.npz"
+ENSEMBLE_CACHE = cache_dir / "ensemble_lab_a.json"
+
+best_margin, best_iterations = LAB_A_MARGIN, LAB_A_GC_ITER
+best_k, best_center_percent = LAB_A_K, LAB_A_CENTER_PCT
+best_radius_percent, best_blur_sigma = LAB_A_RADIUS_PCT, LAB_A_SIGMA
+best_svm_features, best_svm_c = "Lab + kształt i położenie + tekstura", 0.1
+best_svm_index = None
+weights = None
+bias = None
+ensemble_lookup = None
+vote_bits = np.array([1, 2, 4, 8], dtype=np.uint8)
+vote_patterns = ((np.arange(16)[:, None] & vote_bits) != 0).astype(np.uint8)
+
+
+def sample_training_pixels(name, seed):
+    image = load_image(name)
+    trimap = load_trimap(name)
+    features = pixel_features(image)
+    height, width, channels = features.shape
+    labels = cv2.resize(trimap, (width, height), interpolation=cv2.INTER_NEAREST_EXACT).ravel()
+    rng = np.random.default_rng(seed)
+    selected = []
+    for label in (1, 2):
+        indices = np.flatnonzero(labels == label)
+        selected.append(rng.choice(indices, min(48, len(indices)), replace=False))
+    indices = np.concatenate(selected)
+    return features.reshape(-1, channels)[indices], (labels[indices] == 1).astype(np.uint8)
+
+
+def ensure_svm_weights():
+    global weights, bias, best_svm_index  # noqa: PLW0603
+    if SVM_CACHE.is_file() and not RECOMPUTE:
+        data = np.load(SVM_CACHE)
+        weights = data["weights"]
+        bias = data["bias"]
+        best_svm_index = int(data["best_svm_index"])
+        print("SVM: wczytano cache")
+        return
+    train_names = splits["train"]
+    opencv_threads = cv2.getNumThreads()
+    cv2.setNumThreads(1)
+    try:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            samples = list(pool.map(sample_training_pixels, train_names, range(42, 42 + len(train_names))))
+    finally:
+        cv2.setNumThreads(opencv_threads)
+    X_train = np.concatenate([features for features, _ in samples])
+    y_train = np.concatenate([labels for _, labels in samples])
+    scaler = StandardScaler()
+    X_train_scaled = scaler.fit_transform(X_train)
+    c_values = (0.0001, 0.001, 0.01, 0.1)
+    svm_configurations = [(name, c) for name in feature_sets for c in c_values]
+    weights_local = np.zeros((len(svm_configurations), X_train.shape[1]), dtype=np.float32)
+    bias_local = np.empty(len(svm_configurations), dtype=np.float32)
+    channels = feature_sets[best_svm_features]
+    for index, (feature_set, c) in enumerate(svm_configurations):
+        if feature_set != best_svm_features:
+            continue
+        model = LinearSVC(C=c, dual=False, max_iter=1000)
+        model.fit(X_train_scaled[:, channels], y_train)
+        weights_local[index, channels] = model.coef_[0] / scaler.scale_[list(channels)]
+        bias_local[index] = model.intercept_[0] - weights_local[index] @ scaler.mean_
+    best_svm_index = svm_configurations.index((best_svm_features, best_svm_c))
+    weights = weights_local
+    bias = bias_local
+    np.savez_compressed(SVM_CACHE, weights=weights, bias=bias, best_svm_index=best_svm_index)
+    print("SVM: wytrenowano i zapisano cache")
+
+
+def segment_svm(image_rgb):
+    scores = pixel_features(image_rgb) @ weights[best_svm_index] + bias[best_svm_index]
+    return mask_from_scores(scores, image_rgb.shape[:2])
+
+
+def encode_base_votes(image):
+    masks = (
+        segment_grabcut(image, margin=best_margin, iterations=best_iterations),
+        segment_kmeans(image, k=best_k, center_fraction=best_center_percent / 100),
+        segment_watershed(image, seed_radius=best_radius_percent / 100, blur_sigma=best_blur_sigma),
+        segment_svm(image),
+    )
+    return np.stack(masks, axis=-1) @ vote_bits
+
+
+def ensure_ensemble():
+    global ensemble_lookup
+    if ENSEMBLE_CACHE.is_file() and not RECOMPUTE:
+        payload = json.loads(ENSEMBLE_CACHE.read_text(encoding="utf-8"))
+        ensemble_lookup = np.array(payload["ensemble_lookup"], dtype=np.uint8)
+        print("Ensemble: wczytano cache")
+        return
+    fit_names = Random(42).sample(splits["val"], k=100)
+
+    def count_votes_by_class(name):
+        image = load_image(name)
+        trimap = load_trimap(name)
+        codes = encode_base_votes(image)
+        return np.stack([
+            np.bincount(codes[trimap == label], minlength=len(vote_patterns))
+            for label in (2, 1)
+        ])
+
+    opencv_threads = cv2.getNumThreads()
+    cv2.setNumThreads(1)
+    try:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            fit_counts = np.sum(list(pool.map(count_votes_by_class, fit_names)), axis=0)
+    finally:
+        cv2.setNumThreads(opencv_threads)
+
+    ensemble_model = LogisticRegression()
+    ensemble_model.fit(
+        np.repeat(vote_patterns, 2, axis=0),
+        np.tile([0, 1], len(vote_patterns)),
+        sample_weight=fit_counts.T.ravel(),
+    )
+    ensemble_lookup = ensemble_model.predict(vote_patterns).astype(np.uint8)
+    ENSEMBLE_CACHE.write_text(
+        json.dumps({"ensemble_lookup": ensemble_lookup.tolist(), "fit_names": fit_names}),
+        encoding="utf-8",
+    )
+    print("Ensemble: dopasowano na 100 zdj. walidacji")
+
+
+def segment_ensemble(image_rgb):
+    return ensemble_lookup[encode_base_votes(image_rgb)]
+
+
+def segment_ensemble_morph(image_rgb):
+    return refine_ensemble_mask(segment_ensemble(image_rgb))
+
+
+def segment_deeplab_ft(image_rgb):
+    _, mask = deeplab_finetuned_predict(image_rgb, deeplab_ft)
+    return mask
+
+
+def segment_deeplab_ft_hybrid(image_rgb):
+    prob, _ = deeplab_finetuned_predict(image_rgb, deeplab_ft)
+    base = hybrid_threshold(prob, best_threshold)
+    base = hybrid_morphology(base, *best_morph)
+    return hybrid_grabcut_from_mask(image_rgb, base, best_gc_hybrid[0], best_gc_hybrid[1])
+
+
+TEST_METHODS: dict[str, callable] = {}
+
+
+def register_test_methods():
+    TEST_METHODS.clear()
+    TEST_METHODS.update({
+        "GrabCut (lab A)": lambda image: segment_grabcut(image, margin=LAB_A_MARGIN, iterations=LAB_A_GC_ITER),
+        "Ensemble ważony + morfo (lab A)": segment_ensemble_morph,
+        "DeepLab zero-shot": lambda image: deeplab_voc_pet_prob(image)[1],
+        **{f"Hybryda · {name}": fn for name, fn in HYBRID_VARIANTS.items()},
+        "DeepLab fine-tuned": segment_deeplab_ft,
+        "DeepLab fine-tuned + hybryda": segment_deeplab_ft_hybrid,
+    })
+
+
+def evaluate_on_names(method_key: str, segment_fn, names: list[str]) -> pd.DataFrame:
+    cached = load_cache(method_key)
+    if cached is not None and set(cached["name"]) >= set(names):
+        return cached
+
+    rows = []
+    opencv_threads = cv2.getNumThreads()
+    cv2.setNumThreads(1)
+
+    def process(name):
+        image = load_image(name)
+        trimap = load_trimap(name)
+        t0 = time.perf_counter()
+        mask = segment_fn(image)
+        elapsed = time.perf_counter() - t0
+        tp, fp, fn = overlap_counts(mask, trimap)
+        return {"name": name, "tp": tp, "fp": fp, "fn": fn, "seconds": elapsed}
+
+    try:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for row in tqdm(pool.map(process, names), total=len(names), desc=method_key):
+                rows.append(row)
+    finally:
+        cv2.setNumThreads(opencv_threads)
+    return save_cache(method_key, rows)
+
+
+ensure_svm_weights()
+ensure_ensemble()
+register_test_methods()
+
+test_names = splits["test"]
+summary_rows = []
+
+for method_key, segment_fn in TEST_METHODS.items():
+    frame = evaluate_on_names(method_key, segment_fn, test_names)
+    counts = frame[["tp", "fp", "fn"]].to_numpy()
+    iou, dice = scores_from_counts(counts)
+    summary_rows.append({
+        "Metoda": method_key,
+        "Średnie IoU": float(iou.mean()),
+        "Mediana IoU": float(np.median(iou)),
+        "Średnie Dice": float(dice.mean()),
+        "Mediana Dice": float(np.median(dice)),
+        "Średni czas [ms]": float(frame["seconds"].mean() * 1000),
+    })
+
+summary = pd.DataFrame(summary_rows).sort_values("Średnie IoU", ascending=False)
+display(summary)
+summary.to_csv(cache_dir / "test_summary.csv", index=False)
+
+------------------
+
+----- stdout -----
+SVM: wytrenowano i zapisano cache
+----- stdout -----
+Ensemble: dopasowano na 100 zdj. walidacji
+------------------
+
+[31m---------------------------------------------------------------------------[39m
+[31merror[39m                                     Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[9][39m[32m, line 197[39m
+[32m    193[39m test_names = splits[[33m"test"[39m]
+[32m    194[39m summary_rows = []
+[32m    195[39m 
+[32m    196[39m [38;5;28;01mfor[39;00m method_key, segment_fn [38;5;28;01min[39;00m TEST_METHODS.items():
+[32m--> [39m[32m197[39m     frame = evaluate_on_names(method_key, segment_fn, test_names)
+[32m    198[39m     counts = frame[[[33m"tp"[39m, [33m"fp"[39m, [33m"fn"[39m]].to_numpy()
+[32m    199[39m     iou, dice = scores_from_counts(counts)
+[32m    200[39m     summary_rows.append({
+
+[36mCell[39m[36m [39m[32mIn[9][39m[32m, line 185[39m, in [36mevaluate_on_names[39m[34m(method_key, segment_fn, names)[39m
+[32m    181[39m         [38;5;28;01mwith[39;00m ThreadPoolExecutor(max_workers=[32m4[39m) [38;5;28;01mas[39;00m pool:
+[32m    182[39m             [38;5;28;01mfor[39;00m row [38;5;28;01min[39;00m tqdm(pool.map(process, names), total=len(names), desc=method_key):
+[32m    183[39m                 rows.append(row)
+[32m    184[39m     [38;5;28;01mfinally[39;00m:
+[32m--> [39m[32m185[39m         cv2.setNumThreads(opencv_threads)
+[32m    186[39m     [38;5;28;01mreturn[39;00m save_cache(method_key, rows)
+
+[36mFile [39m[32m~/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/tqdm/notebook.py:249[39m, in [36mtqdm_notebook.__iter__[39m[34m(self)[39m
+[32m    247[39m [38;5;28;01mtry[39;00m:
+[32m    248[39m     it = [38;5;28msuper[39m().[34m__iter__[39m()
+[32m--> [39m[32m249[39m     [38;5;28;01myield from[39;00m it
+[32m    250[39m [38;5;66;03m# NB: except ... [ as ...] breaks IPython async KeyboardInterrupt[39;00m
+[32m    251[39m [38;5;28;01mexcept[39;00m:  [38;5;66;03m# NOQA[39;00m
+
+[36mFile [39m[32m~/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/tqdm/std.py:1187[39m, in [36mtqdm.__iter__[39m[34m(self)[39m
+[32m   1184[39m time = [38;5;28mself[39m._time
+[32m   1186[39m [38;5;28;01mtry[39;00m:
+[32m-> [39m[32m1187[39m [30;43m    [39;49m[30;43;01mfor[39;49;00m[30;43m [39;49m[30;43mobj[39;49m[30;43m [39;49m[30;43;01min[39;49;00m[30;43m [39;49m[30;43miterable[39;49m[30;43m:[39;49m
+[32m   1188[39m [30;43m        [39;49m[30;43;01myield[39;49;00m[30;43m [39;49m[30;43mobj[39;49m
+[32m   1189[39m [30;43m        [39;49m[30;43;03m# Update and possibly print the progress bar.[39;49;00m
+[32m   1190[39m [30;43m        [39;49m[30;43;03m# Note: does not call self.update(1) for speed optimisation.[39;49;00m
+
+[36mFile [39m[32m~/.local/share/uv/python/cpython-3.13.15-linux-x86_64-gnu/lib/python3.13/concurrent/futures/_base.py:625[39m, in [36mExecutor.map.<locals>.result_iterator[39m[34m()[39m
+[32m    622[39m [38;5;28;01mwhile[39;00m fs:
+[32m    623[39m     [38;5;66;03m# Careful not to keep a reference to the popped future[39;00m
+[32m    624[39m     [38;5;28;01mif[39;00m timeout [38;5;129;01mis[39;00m [38;5;28;01mNone[39;00m:
+[32m--> [39m[32m625[39m         [38;5;28;01myield[39;00m [30;43m_result_or_cancel[39;49m[30;43m([39;49m[30;43mfs[39;49m[30;43m.[39;49m[30;43mpop[39;49m[30;43m([39;49m[30;43m)[39;49m[30;43m)[39;49m
+[32m    626[39m     [38;5;28;01melse[39;00m:
+[32m    627[39m         [38;5;28;01myield[39;00m _result_or_cancel(fs.pop(), end_time - time.monotonic())
+
+[36mFile [39m[32m~/.local/share/uv/python/cpython-3.13.15-linux-x86_64-gnu/lib/python3.13/concurrent/futures/_base.py:318[39m, in [36m_result_or_cancel[39m[34m(***failed resolving arguments***)[39m
+[32m    316[39m [38;5;28;01mtry[39;00m:
+[32m    317[39m     [38;5;28;01mtry[39;00m:
+[32m--> [39m[32m318[39m         [38;5;28;01mreturn[39;00m [30;43mfut[39;49m[30;43m.[39;49m[30;43mresult[39;49m[30;43m([39;49m[30;43mtimeout[39;49m[30;43m)[39;49m
+[32m    319[39m     [38;5;28;01mfinally[39;00m:
+[32m    320[39m         fut.cancel()
+
+[36mFile [39m[32m~/.local/share/uv/python/cpython-3.13.15-linux-x86_64-gnu/lib/python3.13/concurrent/futures/_base.py:453[39m, in [36mFuture.result[39m[34m(self, timeout)[39m
+[32m    451[39m     [38;5;28;01mraise[39;00m CancelledError()
+[32m    452[39m [38;5;28;01melif[39;00m [38;5;28mself[39m._state == FINISHED:
+[32m--> [39m[32m453[39m     [38;5;28;01mreturn[39;00m [30;43mself[39;49m[30;43m.[39;49m[30;43m__get_result[39;49m[30;43m([39;49m[30;43m)[39;49m
+[32m    455[39m [38;5;28mself[39m._condition.wait(timeout)
+[32m    457[39m [38;5;28;01mif[39;00m [38;5;28mself[39m._state [38;5;129;01min[39;00m [CANCELLED, CANCELLED_AND_NOTIFIED]:
+
+[36mFile [39m[32m~/.local/share/uv/python/cpython-3.13.15-linux-x86_64-gnu/lib/python3.13/concurrent/futures/_base.py:402[39m, in [36mFuture.__get_result[39m[34m(self)[39m
+[32m    400[39m [38;5;28;01mif[39;00m [38;5;28mself[39m._exception [38;5;129;01mis[39;00m [38;5;129;01mnot[39;00m [38;5;28;01mNone[39;00m:
+[32m    401[39m     [38;5;28;01mtry[39;00m:
+[32m--> [39m[32m402[39m         [38;5;28;01mraise[39;00m [38;5;28mself[39m._exception
+[32m    403[39m     [38;5;28;01mfinally[39;00m:
+[32m    404[39m         [38;5;66;03m# Break a reference cycle with the exception in self._exception[39;00m
+[32m    405[39m         [38;5;28mself[39m = [38;5;28;01mNone[39;00m
+
+[36mFile [39m[32m~/.local/share/uv/python/cpython-3.13.15-linux-x86_64-gnu/lib/python3.13/concurrent/futures/thread.py:59[39m, in [36m_WorkItem.run[39m[34m(self)[39m
+[32m     56[39m     [38;5;28;01mreturn[39;00m
+[32m     58[39m [38;5;28;01mtry[39;00m:
+[32m---> [39m[32m59[39m     result = [30;43mself[39;49m[30;43m.[39;49m[30;43mfn[39;49m[30;43m([39;49m[30;43m*[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43margs[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43m*[39;49m[30;43m*[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mkwargs[39;49m[30;43m)[39;49m
+[32m     60[39m [38;5;28;01mexcept[39;00m [38;5;167;01mBaseException[39;00m [38;5;28;01mas[39;00m exc:
+[32m     61[39m     [38;5;28mself[39m.future.set_exception(exc)
+
+[36mCell[39m[36m [39m[32mIn[9][39m[32m, line 175[39m, in [36mevaluate_on_names.<locals>.process[39m[34m(name)[39m
+[32m    171[39m     [38;5;28;01mdef[39;00m process(name):
+[32m    172[39m         image = load_image(name)
+[32m    173[39m         trimap = load_trimap(name)
+[32m    174[39m         t0 = time.perf_counter()
+[32m--> [39m[32m175[39m         mask = segment_fn(image)
+[32m    176[39m         elapsed = time.perf_counter() - t0
+[32m    177[39m         tp, fp, fn = overlap_counts(mask, trimap)
+[32m    178[39m         [38;5;28;01mreturn[39;00m {[33m"name"[39m: name, [33m"tp"[39m: tp, [33m"fp"[39m: fp, [33m"fn"[39m: fn, [33m"seconds"[39m: elapsed}
+
+[36mCell[39m[36m [39m[32mIn[5][39m[32m, line 107[39m, in [36msegment_deeplab_hybrid[39m[34m(image_rgb)[39m
+[32m    104[39m [38;5;28;01mdef[39;00m segment_deeplab_hybrid(image_rgb: np.ndarray) -> np.ndarray:
+[32m    105[39m     base = hybrid_threshold(deeplab_prob_map(image_rgb), best_threshold)
+[32m    106[39m     base = hybrid_morphology(base, *best_morph)
+[32m--> [39m[32m107[39m     [38;5;28;01mreturn[39;00m hybrid_grabcut_from_mask(image_rgb, base, best_gc_hybrid[[32m0[39m], best_gc_hybrid[[32m1[39m])
+
+[36mCell[39m[36m [39m[32mIn[5][39m[32m, line 41[39m, in [36mhybrid_grabcut_from_mask[39m[34m(image_rgb, init_mask, band_px, iterations)[39m
+[32m     37[39m     bg_model = np.zeros(([32m1[39m, [32m65[39m), np.float64)
+[32m     38[39m     fg_model = np.zeros(([32m1[39m, [32m65[39m), np.float64)
+[32m     39[39m     image_bgr = cv2.cvtColor(image_rgb, cv2.COLOR_RGB2BGR)
+[32m     40[39m     cv2.setRNGSeed([32m42[39m)
+[32m---> [39m[32m41[39m     cv2.grabCut(image_bgr, labels, [38;5;28;01mNone[39;00m, bg_model, fg_model, iterations, cv2.GC_INIT_WITH_MASK)
+[32m     42[39m     [38;5;28;01mreturn[39;00m ((labels == cv2.GC_FGD) | (labels == cv2.GC_PR_FGD)).astype(np.uint8)
+
+[31merror[39m: OpenCV(5.1.0) /io/opencv/modules/imgproc/src/grabcut.cpp:386: error: (-215:Assertion failed) !bgdSamples.empty() && !fgdSamples.empty() in function 'initGMMs'
+
+
+[NbConvertApp] Converting notebook segmentacja_neuronowa.ipynb to notebook
+/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/bin/jupyter-nbconvert", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/jupyter_core/application.py", line 284, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/traitlets/config/application.py", line 1080, in launch_instance
+    app.start()
+    ~~~~~~~~~^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 426, in start
+    self.convert_notebooks()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 603, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 569, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        notebook_filename, resources, input_buffer=input_buffer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 493, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        notebook_filename, resources=resources
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 200, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 219, in from_file
+    return self.from_notebook_node(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        nbformat.read(file_stream, as_version=4), resources=resources, **kw
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/exporters/notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 352, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/preprocessors/base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/preprocessors/execute.py", line 111, in preprocess
+    self.preprocess_cell(cell, resources, index)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbconvert/preprocessors/execute.py", line 132, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/jupyter_core/utils/__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/womackow/.local/share/uv/python/cpython-3.13.15-linux-x86_64-gnu/lib/python3.13/asyncio/base_events.py", line 726, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbclient/client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbclient/client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+IMAGENET_MEAN = (0.485, 0.456, 0.406)
+IMAGENET_STD = (0.229, 0.224, 0.225)
+TRAIN_SIZE = 384
+EPOCHS = 10
+BATCH_SIZE = 8
+
+
+class PetSegDataset(Dataset):
+    def __init__(self, names: list[str], *, train: bool):
+        self.names = names
+        self.train = train
+
+    def __len__(self) -> int:
+        return len(self.names)
+
+    def __getitem__(self, index: int):
+        name = self.names[index]
+        image = load_image(name)
+        trimap = load_trimap(name)
+        image_t = torch.from_numpy(image).permute(2, 0, 1).float() / 255.0
+        label = np.zeros(trimap.shape, dtype=np.int64)
+        label[trimap == 1] = 1
+        label[trimap == 2] = 0
+        label[trimap == 3] = 255
+        label_t = torch.from_numpy(label)
+
+        height, width = image_t.shape[1:]
+        if self.train:
+            scale = TRAIN_SIZE / min(height, width)
+            new_h, new_w = round(height * scale), round(width * scale)
+            image_t = F.interpolate(image_t.unsqueeze(0), size=(new_h, new_w), mode="bilinear", align_corners=False)[0]
+            label_t = F.interpolate(label_t.unsqueeze(0).unsqueeze(0).float(), size=(new_h, new_w), mode="nearest")[0, 0].long()
+            pad_h = max(0, TRAIN_SIZE - new_h)
+            pad_w = max(0, TRAIN_SIZE - new_w)
+            if pad_h or pad_w:
+                image_t = F.pad(image_t, (0, pad_w, 0, pad_h))
+                label_t = F.pad(label_t, (0, pad_w, 0, pad_h), value=255)
+            if torch.rand(()) < 0.5:
+                image_t = torch.flip(image_t, dims=(2,))
+                label_t = torch.flip(label_t, dims=(1,))
+            top = torch.randint(0, max(1, image_t.shape[1] - TRAIN_SIZE + 1), ())
+            left = torch.randint(0, max(1, image_t.shape[2] - TRAIN_SIZE + 1), ())
+            image_t = image_t[:, top:top + TRAIN_SIZE, left:left + TRAIN_SIZE]
+            label_t = label_t[top:top + TRAIN_SIZE, left:left + TRAIN_SIZE]
+        else:
+            image_t = F.interpolate(image_t.unsqueeze(0), size=(TRAIN_SIZE, TRAIN_SIZE), mode="bilinear", align_corners=False)[0]
+            label_t = F.interpolate(label_t.unsqueeze(0).unsqueeze(0).float(), size=(TRAIN_SIZE, TRAIN_SIZE), mode="nearest")[0, 0].long()
+
+        mean = torch.tensor(IMAGENET_MEAN)[:, None, None]
+        std = torch.tensor(IMAGENET_STD)[:, None, None]
+        image_t = (image_t - mean) / std
+        return image_t, label_t, name
+
+
+def deeplab_finetuned_predict(image_rgb: np.ndarray, model: nn.Module) -> tuple[np.ndarray, np.ndarray]:
+    height, width = image_rgb.shape[:2]
+    tensor = torch.from_numpy(image_rgb).permute(2, 0, 1).float() / 255.0
+    mean = torch.tensor(IMAGENET_MEAN)[:, None, None]
+    std = torch.tensor(IMAGENET_STD)[:, None, None]
+    tensor = ((tensor - mean) / std).unsqueeze(0).to(device)
+    tensor = F.interpolate(tensor, size=(TRAIN_SIZE, TRAIN_SIZE), mode="bilinear", align_corners=False)
+    with torch.inference_mode():
+        logits = model(tensor)["out"]
+    prob = torch.softmax(logits, dim=1)[0, 1]
+    prob = F.interpolate(prob.unsqueeze(0).unsqueeze(0), size=(height, width), mode="bilinear", align_corners=False)[0, 0]
+    prob_np = prob.cpu().numpy()
+    return prob_np, (prob_np >= 0.5).astype(np.uint8)
+
+
+def epoch_metrics(model: nn.Module, names: list[str]) -> tuple[float, float, float]:
+    model.eval()
+    counts = []
+    correct = total = 0
+    for name in names:
+        image = load_image(name)
+        trimap = load_trimap(name)
+        _, mask = deeplab_finetuned_predict(image, model)
+        counts.append(overlap_counts(mask, trimap))
+        valid = trimap != 3
+        gt = (trimap == 1)
+        correct += int(np.count_nonzero(((mask == 1) == gt) & valid))
+        total += int(np.count_nonzero(valid))
+    iou, dice = scores_from_counts(np.array(counts))
+    acc = correct / max(1, total)
+    return float(iou.mean()), float(dice.mean()), acc
+
+
+def latest_checkpoint() -> Path | None:
+    paths = sorted(checkpoint_dir.glob("deeplab2cls_*.pt"))
+    return paths[-1] if paths else None
+
+
+def run_finetune() -> tuple[nn.Module, dict]:
+    ckpt_path = latest_checkpoint()
+    meta: dict = {}
+    if ckpt_path and not RETRAIN:
+        model = make_deeplab(2, finetuned_path=ckpt_path)
+        meta_path = ckpt_path.with_suffix(".json")
+        if meta_path.is_file():
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        print(f"Załadowano checkpoint {ckpt_path.name}")
+        return model, meta
+
+    stamp = datetime.now().strftime("%Y-%m-%d_%H%M")
+    ckpt_path = checkpoint_dir / f"deeplab2cls_{stamp}.pt"
+    model = make_deeplab(2).train().to(device)
+    optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4, weight_decay=1e-4)
+    criterion = nn.CrossEntropyLoss(ignore_index=255)
+    train_loader = DataLoader(PetSegDataset(splits["train"], train=True), batch_size=BATCH_SIZE, shuffle=True, num_workers=2, pin_memory=True)
+
+    history = {"train_loss": [], "val_iou": [], "val_dice": [], "val_acc": [], "epoch_seconds": []}
+    scaler = torch.cuda.amp.GradScaler(enabled=device.type == "cuda")
+    best_iou = -1.0
+    best_state = None
+
+    for epoch in range(EPOCHS):
+        t0 = time.perf_counter()
+        model.train()
+        losses = []
+        for images, labels, _ in tqdm(train_loader, desc=f"Epoka {epoch + 1}/{EPOCHS}"):
+            images = images.to(device, non_blocking=True)
+            labels = labels.to(device, non_blocking=True)
+            optimizer.zero_grad(set_to_none=True)
+            with torch.cuda.amp.autocast(enabled=device.type == "cuda"):
+                out = model(images)["out"]
+                loss = criterion(out, labels)
+            scaler.scale(loss).backward()
+            scaler.step(optimizer)
+            scaler.update()
+            losses.append(float(loss.detach().cpu()))
+        val_iou, val_dice, val_acc = epoch_metrics(model, splits["val"])
+        sec = time.perf_counter() - t0
+        history["train_loss"].append(float(np.mean(losses)))
+        history["val_iou"].append(val_iou)
+        history["val_dice"].append(val_dice)
+        history["val_acc"].append(val_acc)
+        history["epoch_seconds"].append(sec)
+        print(f"Epoka {epoch + 1}: loss={history['train_loss'][-1]:.4f} val IoU={val_iou:.4f} Dice={val_dice:.4f} acc={val_acc:.4f} czas={sec:.1f}s")
+        if val_iou > best_iou:
+            best_iou = val_iou
+            best_state = {key: value.cpu() for key, value in model.state_dict().items()}
+
+    assert best_state is not None
+    model.load_state_dict(best_state)
+    model.eval()
+    torch.save(model.state_dict(), ckpt_path)
+    meta = {
+        "checkpoint": ckpt_path.name,
+        "epochs": EPOCHS,
+        "batch_size": BATCH_SIZE,
+        "train_size": TRAIN_SIZE,
+        "best_val_iou": best_iou,
+        "history": history,
+        "hybrid_params": {
+            "threshold": best_threshold,
+            "morph": best_morph,
+            "grabcut": best_gc_hybrid,
+        },
+    }
+    ckpt_path.with_suffix(".json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+    print(f"Zapisano {ckpt_path}")
+    return model, meta
+
+
+deeplab_ft, finetune_meta = run_finetune()
+
+------------------
+
+----- stdout -----
+Downloading: "https://download.pytorch.org/models/mobilenet_v3_large-8738ca79.pth" to /home/womackow/.cache/torch/hub/checkpoints/mobilenet_v3_large-8738ca79.pth
+----- stderr -----
+  0%|          | 0.00/21.1M [00:00<?, ?B/s]
+----- stderr -----
+  4%|▍         | 896k/21.1M [00:00<00:02, 8.59MB/s]
+----- stderr -----
+  9%|▉         | 2.00M/21.1M [00:00<00:01, 10.3MB/s]
+----- stderr -----
+ 15%|█▍        | 3.12M/21.1M [00:00<00:01, 10.9MB/s]
+----- stderr -----
+ 20%|██        | 4.25M/21.1M [00:00<00:01, 11.2MB/s]
+----- stderr -----
+ 25%|██▌       | 5.38M/21.1M [00:00<00:01, 11.4MB/s]
+----- stderr -----
+ 31%|███       | 6.50M/21.1M [00:00<00:01, 11.5MB/s]
+----- stderr -----
+ 37%|███▋      | 7.75M/21.1M [00:00<00:01, 11.6MB/s]
+----- stderr -----
+ 42%|████▏     | 8.88M/21.1M [00:00<00:01, 11.7MB/s]
+----- stderr -----
+ 47%|████▋     | 10.0M/21.1M [00:00<00:01, 11.6MB/s]
+----- stderr -----
+ 53%|█████▎    | 11.1M/21.1M [00:01<00:00, 11.6MB/s]
+----- stderr -----
+ 58%|█████▊    | 12.2M/21.1M [00:01<00:00, 11.7MB/s]
+----- stderr -----
+ 63%|██████▎   | 13.4M/21.1M [00:01<00:00, 11.7MB/s]
+----- stderr -----
+ 69%|██████▊   | 14.5M/21.1M [00:01<00:00, 11.7MB/s]
+----- stderr -----
+ 74%|███████▍  | 15.6M/21.1M [00:01<00:00, 11.7MB/s]
+----- stderr -----
+ 79%|███████▉  | 16.8M/21.1M [00:01<00:00, 11.7MB/s]
+----- stderr -----
+ 85%|████████▍ | 17.9M/21.1M [00:01<00:00, 11.7MB/s]
+----- stderr -----
+ 90%|████████▉ | 19.0M/21.1M [00:01<00:00, 11.7MB/s]
+----- stderr -----
+ 95%|█████████▌| 20.1M/21.1M [00:01<00:00, 11.7MB/s]
+----- stderr -----
+100%|██████████| 21.1M/21.1M [00:01<00:00, 11.5MB/s]
+----- stderr -----
+
+------------------
+
+[31m---------------------------------------------------------------------------[39m
+[31mRuntimeError[39m                              Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[7][39m[32m, line 165[39m
+[32m    161[39m     print(f"Zapisano {ckpt_path}")
+[32m    162[39m     [38;5;28;01mreturn[39;00m model, meta
+[32m    163[39m 
+[32m    164[39m 
+[32m--> [39m[32m165[39m deeplab_ft, finetune_meta = run_finetune()
+
+[36mCell[39m[36m [39m[32mIn[7][39m[32m, line 97[39m, in [36mrun_finetune[39m[34m()[39m
+[32m     93[39m [38;5;28;01mdef[39;00m run_finetune() -> tuple[nn.Module, dict]:
+[32m     94[39m     ckpt_path = latest_checkpoint()
+[32m     95[39m     meta: dict = {}
+[32m     96[39m     [38;5;28;01mif[39;00m ckpt_path [38;5;28;01mand[39;00m [38;5;28;01mnot[39;00m RETRAIN:
+[32m---> [39m[32m97[39m         model = make_deeplab([32m2[39m, finetuned_path=ckpt_path)
+[32m     98[39m         meta_path = ckpt_path.with_suffix([33m".json"[39m)
+[32m     99[39m         [38;5;28;01mif[39;00m meta_path.is_file():
+[32m    100[39m             meta = json.loads(meta_path.read_text(encoding=[33m"utf-8"[39m))
+
+[36mCell[39m[36m [39m[32mIn[2][39m[32m, line 10[39m, in [36mmake_deeplab[39m[34m(num_classes, finetuned_path)[39m
+[32m      6[39m [38;5;28;01mdef[39;00m make_deeplab(num_classes: int = [32m21[39m, *, finetuned_path: Path | [38;5;28;01mNone[39;00m = [38;5;28;01mNone[39;00m) -> nn.Module:
+[32m      7[39m     [38;5;28;01mif[39;00m finetuned_path [38;5;28;01mis[39;00m [38;5;28;01mnot[39;00m [38;5;28;01mNone[39;00m [38;5;28;01mand[39;00m finetuned_path.is_file() [38;5;28;01mand[39;00m [38;5;28;01mnot[39;00m RETRAIN:
+[32m      8[39m         model = deeplabv3_mobilenet_v3_large(weights=[38;5;28;01mNone[39;00m, num_classes=[32m2[39m)
+[32m      9[39m         state = torch.load(finetuned_path, map_location=device, weights_only=[38;5;28;01mTrue[39;00m)
+[32m---> [39m[32m10[39m         model.load_state_dict(state)
+[32m     11[39m         [38;5;28;01mreturn[39;00m model.eval().to(device)
+[32m     12[39m     model = deeplabv3_mobilenet_v3_large(weights=DEEPLAB_WEIGHTS)
+[32m     13[39m     [38;5;28;01mif[39;00m num_classes != [32m21[39m:
+
+[36mFile [39m[32m~/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py:2647[39m, in [36mModule.load_state_dict[39m[34m(self, state_dict, strict, assign)[39m
+[32m   2639[39m         error_msgs.insert(
+[32m   2640[39m             [32m0[39m,
+[32m   2641[39m             [33m"[39m[33mMissing key(s) in state_dict: [39m[38;5;132;01m{}[39;00m[33m. [39m[33m"[39m.format(
+[32m   2642[39m                 [33m"[39m[33m, [39m[33m"[39m.join([33mf[39m[33m'[39m[33m"[39m[38;5;132;01m{[39;00mk[38;5;132;01m}[39;00m[33m"[39m[33m'[39m [38;5;28;01mfor[39;00m k [38;5;129;01min[39;00m missing_keys)
+[32m   2643[39m             ),
+[32m   2644[39m         )
+[32m   2646[39m [38;5;28;01mif[39;00m [38;5;28mlen[39m(error_msgs) > [32m0[39m:
+[32m-> [39m[32m2647[39m     [38;5;28;01mraise[39;00m [38;5;167;01mRuntimeError[39;00m(
+[32m   2648[39m         [33m"[39m[33mError(s) in loading state_dict for [39m[38;5;132;01m{}[39;00m[33m:[39m[38;5;130;01m\n[39;00m[38;5;130;01m\t[39;00m[38;5;132;01m{}[39;00m[33m"[39m.format(
+[32m   2649[39m             [38;5;28mself[39m.[34m__class__[39m.[34m__name__[39m, [33m"[39m[38;5;130;01m\n[39;00m[38;5;130;01m\t[39;00m[33m"[39m.join(error_msgs)
+[32m   2650[39m         )
+[32m   2651[39m     )
+[32m   2652[39m [38;5;28;01mreturn[39;00m _IncompatibleKeys(missing_keys, unexpected_keys)
+
+[31mRuntimeError[39m: Error(s) in loading state_dict for DeepLabV3:
+	Unexpected key(s) in state_dict: "aux_classifier.0.weight", "aux_classifier.1.weight", "aux_classifier.1.bias", "aux_classifier.1.running_mean", "aux_classifier.1.running_var", "aux_classifier.1.num_batches_tracked", "aux_classifier.4.weight", "aux_classifier.4.bias". 
+
+[NbConvertApp] Converting notebook segmentacja_neuronowa.ipynb to notebook
+/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 6003884 bytes to segmentacja_neuronowa.ipynb
+[NbConvertApp] Converting notebook segmentacja_neuronowa.ipynb to notebook
+/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 5994675 bytes to segmentacja_neuronowa.ipynb
+[NbConvertApp] Converting notebook segmentacja_neuronowa.ipynb to notebook
+/home/womackow/CODE_SPACE/agh/sem2/pattern_recognition/lab4b/.venv/lib/python3.13/site-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 6134391 bytes to segmentacja_neuronowa.ipynb
